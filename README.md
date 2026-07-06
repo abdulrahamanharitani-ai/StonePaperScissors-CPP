@@ -16,3 +16,4 @@ A classic Rock, Paper, Scissors game built in C++ with a console interface.
 ## 🚀 How to Run
 ```bash
 git clone https://github.com/abdulrahamanharitani-ai/StonePaperScissors-CPP.git
+ ![Game Screenshot](game-result.png)
